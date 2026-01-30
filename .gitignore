@@ -7,15 +7,16 @@ build/
 .pub-cache/
 .pub/
 
-# IDE
+# IDE files
 .idea/
 .vscode/
+*.iml
 *.swp
 
 # OS
 .DS_Store
 
-# Secrets (CRITICAL!)
+# Secrets (IMPORTANT!)
 *.env
 google-services.json
 GoogleService-Info.plist
